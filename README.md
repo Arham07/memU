@@ -1,8 +1,10 @@
+# 📘 README.es.md
+
 <div align="center">
 
 ![MemU Banner](assets/banner.png)
 
-### MemU: The Next-Gen Agentic Memory System
+### MemU: El Sistema de Memoria Agéntica de Nueva Generación
 
 [![PyPI version](https://badge.fury.io/py/memu-py.svg)](https://badge.fury.io/py/memu-py)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
@@ -11,149 +13,154 @@
 [![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?logo=x&logoColor=white)](https://x.com/memU_ai)
 </div>
 
-**MemU** is a next-generation Agentic Memory System that redesigns Agent memory architecture from a memory-centric perspective—abstracting it as a dynamically evolving data layer that intelligently organizes and retrieves relevant information based on context. Through adaptive retrieval and backtracking mechanisms, it dynamically extracts the most pertinent information. 
-The system employs a **Unified Multimodal Memory** architecture with native support for diverse data types including text, images, and audio, forming a cohesive memory representation.
+**MemU** es un sistema de memoria agéntica de nueva generación que rediseña la arquitectura de memoria de los agentes desde una perspectiva centrada en la memoria—abstrayéndola como una capa de datos que evoluciona dinámicamente y organiza y recupera información relevante de forma inteligente según el contexto.  
+A través de mecanismos de recuperación y retroceso adaptativos, extrae dinámicamente la información más pertinente.  
+El sistema emplea una **Memoria Unificada Multimodal**, con soporte nativo para diversos tipos de datos, incluidos texto, imágenes y audio, formando una representación de memoria coherente.
 
- Visit our homepage: [memu.pro](https://memu.pro/)
+Visita nuestra página principal: [memu.pro](https://memu.pro/)
 
 ---
 
-## ⭐ Star Us on GitHub
+## ⭐ Danos una estrella en GitHub
 
-Star MemU to get notified about new releases and join our growing community of AI developers building intelligent agents with persistent memory capabilities.
+Dale una estrella a MemU para recibir notificaciones sobre nuevos lanzamientos y unirte a nuestra creciente comunidad de desarrolladores de IA que construyen agentes inteligentes con capacidades de memoria persistente.
 
 ![star-us](./assets/star.gif)
 
-**💬 Join our Discord community:** [https://discord.gg/memu](https://discord.gg/memu)
+**💬 Únete a nuestra comunidad en Discord:** [https://discord.gg/memu](https://discord.gg/memu)
 
 ---
 
-## 🚀Get Started
+## 🚀 Comienza Ahora
 
-There are three ways to get started with MemU:
+Hay tres formas de empezar con MemU:
 
-### ☁️ Cloud Version ([Online Platform](https://app.memu.so))
+### ☁️ Versión en la Nube ([Plataforma en Línea](https://app.memu.so))
 
-The fastest way to integrate your application with memU. Perfect for teams and individuals who want immediate access without setup complexity. We host the models, APIs, and cloud storage, ensuring your application gets the best quality AI memory.
+La forma más rápida de integrar tu aplicación con memU. Perfecta para equipos e individuos que desean acceso inmediato sin la complejidad de la configuración. Nosotros alojamos los modelos, las APIs y el almacenamiento en la nube, asegurando que tu aplicación obtenga la mejor calidad de memoria de IA.
 
-- **Instant Access** - Start integrating AI memories in minutes
-- **Managed Infrastructure** - We handle scaling, updates, and maintenance for optimal memory quality
-- **Premium Support** - Subscribe and get priority assistance from our engineering team
+- **Acceso Instantáneo** – Empieza a integrar memorias de IA en minutos  
+- **Infraestructura Gestionada** – Nos encargamos del escalado, actualizaciones y mantenimiento para una memoria óptima  
+- **Soporte Premium** – Suscríbete y obtén asistencia prioritaria del equipo de ingeniería
 
-### Step-by-step
+### Paso a paso
 
-**Step 1:** Create account
+**Paso 1:** Crear una cuenta
 
-Create account on https://app.memu.so
+Crea una cuenta en https://app.memu.so
 
-Then, go to https://app.memu.so/api-key/ for generating api-keys.
+Luego, ve a https://app.memu.so/api-key/ para generar tus claves de API.
 
-**Step 2:** Add three lines to your code
+**Paso 2:** Agrega tres líneas a tu código
 ```python
 pip install memu-py
 
-# Example usage
+# Ejemplo de uso
 from memu import MemuClient
 ```
 
-**Step 3:** Quick Start
+**Paso 3:** Inicio Rápido
 ```python
-# Initialize
+# Inicialización
 memu_client = MemuClient(
     base_url="https://api.memu.so", 
     api_key=os.getenv("MEMU_API_KEY")
 )
 memu_client.memorize_conversation(
-    conversation=conversation_text, # Recommend longer conversation (~8000 tokens), see https://memu.pro/blog/memu-best-practice for details
+    conversation=conversation_text, # Se recomienda una conversación larga (~8000 tokens), ver https://memu.pro/blog/memu-best-practice para más detalles
     user_id="user001", 
     user_name="User", 
     agent_id="assistant001", 
     agent_name="Assistant"
 )
 ```
-Check [API reference](docs/API_REFERENCE.md) or [our blog](https://memu.pro/blog) for more details. 
+Consulta la [Referencia de la API](docs/API_REFERENCE.md) o [nuestro blog](https://memu.pro/blog) para más detalles.  
 
-📖 **See [`example/client/memory.py`](example/client/memory.py) for complete integration details**
+📖 **Consulta [`example/client/memory.py`](example/client/memory.py) para ver los detalles completos de la integración**
 
-✨ **That's it!** MemU remembers everything and helps your AI learn from past conversations.
-
-
-### 🏢 Enterprise Edition
-
-For organizations requiring maximum security, customization, control and best quality:
-
-- **Commercial License** - Full proprietary features, commercial usage rights, white-labeling options
-- **Custom Development** - SSO/RBAC integration, dedicated algorithm team for scenario-specific framework optimization
-- **Intelligence & Analytics** - User behavior analysis, real-time production monitoring, automated agent optimization
-- **Premium Support** - 24/7 dedicated support, custom SLAs, professional implementation services
-
-📧 **Enterprise Inquiries:** [contact@nevamind.ai](mailto:contact@nevamind.ai)
-
-
-### 🏠 Self-Hosting (Community Edition)
-For users and developers who prefer local control, data privacy, or customization:
-
-* **Data Privacy** - Keep sensitive data within your infrastructure
-* **Customization** - Modify and extend the platform to fit your needs
-* **Cost Control** - Avoid recurring cloud fees for large-scale deployments
-
-See [self hosting README](README.self_host.md)
+✨ **¡Eso es todo!** MemU recuerda todo y ayuda a tu IA a aprender de conversaciones pasadas.
 
 ---
 
+### 🏢 Edición Empresarial
 
-## ✨ Key Features
+Para organizaciones que requieren máxima seguridad, personalización, control y la mejor calidad:
 
-### 🎥 Demo Video
+- **Licencia Comercial** – Funciones propietarias completas, derechos de uso comercial, opciones de marca blanca  
+- **Desarrollo Personalizado** – Integración SSO/RBAC, equipo dedicado de algoritmos para optimización específica de escenarios  
+- **Inteligencia y Analítica** – Análisis de comportamiento del usuario, monitoreo en tiempo real, optimización automatizada de agentes  
+- **Soporte Premium** – Soporte 24/7 dedicado, SLA personalizados, servicios profesionales de implementación  
+
+📧 **Consultas Empresariales:** [contact@nevamind.ai](mailto:contact@nevamind.ai)
+
+---
+
+### 🏠 Autoalojamiento (Edición Comunitaria)
+
+Para usuarios y desarrolladores que prefieren control local, privacidad de datos o personalización:
+
+* **Privacidad de Datos** – Mantén los datos sensibles dentro de tu infraestructura  
+* **Personalización** – Modifica y amplía la plataforma según tus necesidades  
+* **Control de Costos** – Evita tarifas en la nube para despliegues a gran escala  
+
+Consulta el [README de autoalojamiento](README.self_host.md)
+
+---
+
+## ✨ Características Clave
+
+### 🎥 Video Demostrativo
 
 <div align="left">
   <a href="https://www.youtube.com/watch?v=qZIuCoLglHs">
-    <img src="https://img.youtube.com/vi/ueOe4ZPlZLU/maxresdefault.jpg" alt="MemU Demo Video" width="600">
+    <img src="https://img.youtube.com/vi/ueOe4ZPlZLU/maxresdefault.jpg" alt="Video de demostración de MemU" width="600">
   </a>
   <br>
-  <em>Click to watch the MemU demonstration video</em>
+  <em>Haz clic para ver el video de demostración de MemU</em>
 </div>
 
 ---
-## 🎓 **Use Cases**
+
+## 🎓 **Casos de Uso**
 
 | | | | |
 |:---:|:---:|:---:|:---:|
-| <img src="assets/usecase/ai_companion-0000.jpg" width="150" height="200"><br>**AI Companion** | <img src="assets/usecase/ai_role_play-0000.jpg" width="150" height="200"><br>**AI Role Play** | <img src="assets/usecase/ai_ip-0000.png" width="150" height="200"><br>**AI IP Characters** | <img src="assets/usecase/ai_edu-0000.jpg" width="150" height="200"><br>**AI Education** |
-| <img src="assets/usecase/ai_therapy-0000.jpg" width="150" height="200"><br>**AI Therapy** | <img src="assets/usecase/ai_robot-0000.jpg" width="150" height="200"><br>**AI Robot** | <img src="assets/usecase/ai_creation-0000.jpg" width="150" height="200"><br>**AI Creation** | More...|
----
-
-## 🤝 Contributing
-
-We build trust through open-source collaboration. Your creative contributions drive memU's innovation forward. Explore our GitHub issues and projects to get started and make your mark on the future of memU.
-
-📋 **[Read our detailed Contributing Guide →](CONTRIBUTING.md)**
-
-
-### **📄 License**
-
-By contributing to MemU, you agree that your contributions will be licensed under the **Apache License 2.0**.
+| <img src="assets/usecase/ai_companion-0000.jpg" width="150" height="200"><br>**Compañero de IA** | <img src="assets/usecase/ai_role_play-0000.jpg" width="150" height="200"><br>**Juego de Rol IA** | <img src="assets/usecase/ai_ip-0000.png" width="150" height="200"><br>**Personajes IP de IA** | <img src="assets/usecase/ai_edu-0000.jpg" width="150" height="200"><br>**Educación IA** |
+| <img src="assets/usecase/ai_therapy-0000.jpg" width="150" height="200"><br>**Terapia IA** | <img src="assets/usecase/ai_robot-0000.jpg" width="150" height="200"><br>**Robótica IA** | <img src="assets/usecase/ai_creation-0000.jpg" width="150" height="200"><br>**Creación IA** | Más...|
 
 ---
 
-## 🌍 Community
-For more information please contact info@nevamind.ai
+## 🤝 Contribuir
 
-- **GitHub Issues:** Report bugs, request features, and track development. [Submit an issue](https://github.com/NevaMind-AI/memU/issues)
+Construimos confianza a través de la colaboración de código abierto. Tus contribuciones creativas impulsan la innovación de memU. Explora nuestros issues y proyectos en GitHub para comenzar y dejar tu huella en el futuro de memU.
 
-- **Discord:** Get real-time support, chat with the community, and stay updated. [Join us](https://discord.com/invite/hQZntfGsbJ)
-
-- **X (Twitter):** Follow for updates, AI insights, and key announcements. [Follow us](https://x.com/memU_ai)
+📋 **[Lee nuestra Guía Detallada de Contribución →](CONTRIBUTING.md)**
 
 ---
 
-## 🤝 Ecosystem
+### **📄 Licencia**
 
-We're proud to work with amazing organizations:
+Al contribuir a MemU, aceptas que tus contribuciones serán licenciadas bajo la **Licencia Apache 2.0**.
+
+---
+
+## 🌍 Comunidad
+
+Para más información, contacta a info@nevamind.ai
+
+- **Issues de GitHub:** Reporta errores, solicita funciones y sigue el desarrollo. [Enviar un issue](https://github.com/NevaMind-AI/memU/issues)
+- **Discord:** Obtén soporte en tiempo real, chatea con la comunidad y mantente al día. [Únete a nosotros](https://discord.com/invite/hQZntfGsbJ)
+- **X (Twitter):** Sigue nuestras actualizaciones, ideas sobre IA y anuncios clave. [Síguenos](https://x.com/memU_ai)
+
+---
+
+## 🤝 Ecosistema
+
+Nos enorgullece trabajar con organizaciones increíbles:
 
 <div align="center">
 
-### Development Tools
+### Herramientas de Desarrollo
 <a href="https://github.com/TEN-framework/ten-framework"><img src="https://avatars.githubusercontent.com/u/113095513?s=200&v=4" alt="Ten" height="40" style="margin: 10px;"></a>
 <a href="https://github.com/openagents-org/openagents"><img src="assets/partners/openagents.png" alt="OpenAgents" height="40" style="margin: 10px;"></a>
 <a href="https://github.com/camel-ai/camel"><img src="https://avatars.githubusercontent.com/u/134388954?s=200&v=4" alt="Camel" height="40" style="margin: 10px;"></a>
@@ -167,23 +174,22 @@ We're proud to work with amazing organizations:
 
 ---
 
-*Interested in partnering with MemU? Contact us at [contact@nevamind.ai](mailto:contact@nevamind.ai)*
+*¿Interesado en asociarte con MemU? Contáctanos en [contact@nevamind.ai](mailto:contact@nevamind.ai)*
 
 ---
 
-## 📱 Join Our WeChat Community
+## 📱 Únete a Nuestra Comunidad en WeChat
 
-Connect with us on WeChat for the latest updates, community discussions, and exclusive content:
+Conéctate con nosotros en WeChat para las últimas actualizaciones, discusiones de la comunidad y contenido exclusivo:
 
 <div align="center">
-<img src="assets/qrcode.png" alt="MemU WeChat and discord QR Code" width="480" style="border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); margin: 10px;">
+<img src="assets/qrcode.png" alt="Código QR de MemU WeChat y Discord" width="480" style="border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); margin: 10px;">
 
 
-*Scan any of the QR codes above to join our WeChat community*
+*Escanea cualquiera de los códigos QR anteriores para unirte a nuestra comunidad de WeChat*
 
 </div>
 
 ---
 
-*Stay connected with the MemU community! Join our WeChat groups for real-time discussions, technical support, and networking opportunities.*
-
+*¡Mantente conectado con la comunidad MemU! Únete a nuestros grupos de WeChat para discusiones en tiempo real, soporte técnico y oportunidades de networking.*
